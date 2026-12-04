@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Student Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer>
+</script>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="precious.jpg" alt=""><span>Precious Oviangede<small>DATA SCIENCE STUDENT</small></span></a>
+<button class="menu-toggle" aria-expanded="false" type="button">Menu ☰</button><nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="projects.html">Projects</a>
+<a href="planner.html">Planner</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</header>
+<main>
+<div class="page-heading"><p class="eyebrow">GET IN TOUCH</p><h1>Contact me.</h1></div><section class="contact-layout"><div class="contact-info"><p class="eyebrow">STUDENT CONTACT</p><h3>Let’s connect.</h3><p>Email: <a href="mailto:p.oviangbede1502@miva.edu.ng">p.oviangbede1502@miva.edu.ng</a>
+</p></div><div class="form-panel">
+<form id="contactForm" novalidate>
+<label>Name<input id="name" required>
+</label>
+<label>Email address<input id="email" type="email" required>
+</label>
+<label>Phone number<input id="phone" type="tel" required>
+</label>
+<label>Message<textarea id="message" rows="5" required>
+</textarea>
+</label>
+<button>Submit</button>
+</form>
+<p id="contactResult" aria-live="polite">
+</p>
+<p class="note">This is a demonstration form. Messages are validated in the browser, not sent to a server.</p>
+</div></section>
+</main>
+<footer><span>© Precious Oviangede Olohirenuah</span><a href="contact.html">Contact me</a></footer>
+</body>
+</html>
